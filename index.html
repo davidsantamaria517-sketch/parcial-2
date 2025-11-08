@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora Científica Interactiva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Calculadora Científica Interactiva</h1>
+    <p>Seleccione una operación y complete los campos requeridos:</p>
+
+    <!-- 1️⃣ Suma de tres valores -->
+    <section>
+      <h2>Suma de tres valores</h2>
+      <button onclick="sumarValores()">Calcular Suma</button>
+      <p id="resultadoSuma"></p>
+    </section>
+
+    <!-- 2️⃣ Cuadrado de un número -->
+    <section>
+      <h2>Cuadrado de un número</h2>
+      <input type="number" id="numCuadrado" placeholder="Ingrese un número">
+      <button onclick="calcularCuadrado()">Calcular Cuadrado</button>
+      <p id="resultadoCuadrado"></p>
+    </section>
+
+    <!-- 3️⃣ Promedio de calificaciones -->
+    <section>
+      <h2>Promedio de calificaciones</h2>
+      <input type="text" id="nombreEstudiante" placeholder="Nombre del estudiante">
+      <input type="number" id="nota1" placeholder="Calificación 1">
+      <input type="number" id="nota2" placeholder="Calificación 2">
+      <input type="number" id="nota3" placeholder="Calificación 3">
+      <button onclick="calcularPromedio()">Calcular Promedio</button>
+      <p id="resultadoPromedio"></p>
+    </section>
+
+    <!-- 4️⃣ Conversión de unidades -->
+    <section>
+      <h2>Conversión de unidades (metros)</h2>
+      <input type="number" id="valorMetros" placeholder="Ingrese metros">
+      <button onclick="convertirMetros()">Convertir</button>
+      <p id="resultadoConversion"></p>
+    </section>
+
+    <!-- 5️⃣ Comparación de dos valores -->
+    <section>
+      <h2>Comparación de dos valores</h2>
+      <input type="number" id="valor1" placeholder="Primer número">
+      <input type="number" id="valor2" placeholder="Segundo número">
+      <button onclick="compararValores()">Comparar</button>
+      <p id="resultadoComparacion"></p>
+    </section>
+  </div>
+
+  <script src="javascript.js"></script>
+</body>
+</html>
+
